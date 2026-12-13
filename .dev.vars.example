@@ -1,0 +1,4 @@
+# Copy to .dev.vars for local development (npm run dev).
+SECRET=change-me-to-any-long-random-string
+# Lower the minimum allowed run time locally so automated tests can finish quickly.
+MIN_MS=0
